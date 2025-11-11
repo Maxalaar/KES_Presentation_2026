@@ -1,0 +1,48 @@
+\begin{figure}[H]
+    \centering
+    \resizebox{\textwidth}{!}{
+    \begin{tikzpicture}[
+        timeline/.style={draw, thick, -{Stealth[length=3mm]}, line cap=round},
+        connect/.style={thick, gray!70, dashed}
+    ]
+
+    %=== Paramètres de l'échelle temporelle ===%
+    \def\yearmin{2013}
+    \def\yearmax{2025}
+    \def\scalefactor{2} % cm par année
+
+    % Ligne principale
+    \draw[timeline] (0,0) -- ({(\yearmax-\yearmin)*\scalefactor},0);
+
+    %=== Macro pour placer les événements ===%
+    % #1 = année
+    % #2 = texte
+    % #3 = largeur de la bulle (text width)
+    % #4 = hauteur min de la bulle (minimum height)
+    % #5 = offset X
+    % #6 = offset Y
+    % #7 = taille du texte (ex: \small)
+    \newcommand{\event}[7]{
+        \pgfmathsetmacro{\x}{(#1-\yearmin)*\scalefactor} % position X de la date
+        \pgfmathsetmacro{\y}{#6} % offset Y : si 0, pile sur la ligne
+        \node[draw, rounded corners, very thick, fill=blue!10, minimum height=#4, text width=#3, align=center, font=#7] (E#1) at (\x, \y) {\textbf{#1} \\[2pt] #2};
+        \draw[connect] (\x,0) -- (E#1);
+    }
+
+
+    %=== Événements ===%
+    \event{2013}{Deep Q-Network (DQN) par DeepMind pour Atari à partir des pixels.}{5cm}{1cm}{0cm}{0.05cm}{\small};
+    \event{2015}{DDPG (Deep Deterministic Policy Gradient) pour actions continues.}{5cm}{1cm}{0cm}{-0.125cm}{\small};
+    \event{2017}{PPO (Proximal Policy Optimization) introduit par OpenAI.}{5cm}{1cm}{0cm}{0.05cm}{\small};
+    \event{2017}{Emergence de AlphaZero : apprentissage autonome aux échecs, go et shogi.}{5.5cm}{1cm}{0cm}{-0.05cm}{\small};
+    \event{2018}{OpenAI Five bat des équipes semi-professionnelles à Dota 2.}{5.5cm}{1cm}{0cm}{-0.125cm}{\small};
+    \event{2019}{Victoire de AlphaStar à StarCraft II contre des joueurs pros.}{5.5cm}{1cm}{0cm}{0.125cm}{\small};
+    \event{2020}{MuZero : généralisation de AlphaZero, apprenant les règles de l'environnement.}{5.5cm}{1cm}{0cm}{0.05cm}{\small};
+    \event{2022}{Début de RLHF (Reinforcement Learning with Human Feedback) pour modèles de langage.}{5.5cm}{1cm}{0cm}{-0.125cm}{\small};
+    \event{2023}{AlphaTensor (DeepMind) utilise RL pour découvrir des algorithmes optimisés de multiplication matricielle.}{5.5cm}{1cm}{0cm}{0.05cm}{\small};
+    \event{2024}{Chiplet-Gym : Optimisation des architectures d'accélérateurs IA modulaires (\textit{chiplet}) avec Reinforcement Learning.}{6cm}{1cm}{0cm}{-0.05cm}{\small};
+
+    \end{tikzpicture}
+    }
+    \caption{Frise chronologique de l'évolution du Reinforcement Learning et du Deep Reinforcement Learning.}
+\end{figure}

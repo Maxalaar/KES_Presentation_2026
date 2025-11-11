@@ -1,0 +1,33 @@
+\documentclass[aspectratio=169]{beamer}
+\usetheme{Madrid}
+
+\usepackage{bookmark}
+\input{packages.tex}
+\input{setup.tex}
+
+\title{Clustering Agent Representation \\ for Explaining Reinforcement Learning Policies}
+\author{Your Name}
+\date{\today}
+
+\begin{document}
+
+\frame{\titlepage}
+
+\input{frames/reinforcement_learning_basic.tex}
+\input{frames/deep_reinforcement_learning.tex}
+\input{frames/evolution_reinforcement_learning.tex}
+
+\bibliographystyle{apalike}
+\bibliography{
+  references/reinforcement_learning,
+  references/deep_learning,
+  references/deep_clustering,
+  references/interpretability_xai,
+  references/language_models_nlp,
+  references/latent_space_representation,
+  references/classic_clustering,
+  references/computer_tools,
+  references/mathematical_tools
+}
+
+\end{document}

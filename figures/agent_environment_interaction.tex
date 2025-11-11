@@ -1,0 +1,14 @@
+\begin{figure}[H]
+    \centering
+    \resizebox{0.6\textwidth}{!}{
+    \begin{tikzpicture}
+        % Nodes
+        \node[draw, circle, align=center] (agent) at (0, 0) {\Large Agent};
+        \node[draw, circle, align=center] (environment) at (4, 0) {\large Environment};
+    
+        % Arrows with labels
+        \draw[->, bend left=45] (agent) to node[above, font=\small, align=center] {\large $A \title{} \sim \textcolor{mygreen}{\pi(O)}$ \\ Action} (environment);
+        \draw[->, bend left=45] (environment) to node[below, font=\small, align=center] {\large $O$ \\ Observation} (agent);
+    \end{tikzpicture}
+    }
+\end{figure}
