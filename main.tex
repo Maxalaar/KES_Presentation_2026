@@ -1,14 +1,29 @@
 \documentclass[aspectratio=169]{beamer}
-\usetheme{Madrid}
 
 \usepackage{bookmark}
-% \usepackage{fontspec}
 \input{packages.tex}
 \input{setup.tex}
 
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{page number in head/foot}[totalframenumber]
+\setbeamertemplate{footline}{
+  \leavevmode%
+  \hbox{%
+    \begin{beamercolorbox}[wd=\paperwidth,ht=2.5ex,dp=1ex,right]{page number in head/foot}%
+      \usebeamerfont{page number in head/foot}%
+      \usebeamertemplate*{page number in head/foot}%
+      \hspace*{2ex}
+    \end{beamercolorbox}%
+  }%
+}
+
 \title{Clustering Agent Representation \\ for Explaining Reinforcement Learning Policies}
-\author{Your Name}
-\date{\today}
+\author{
+    PhD Student: Maxime Alaarabiou\\
+    Supervisor: Nicolas Delestre\\
+    Co-Supervisor: Laurent Vercouter\\
+}
+\date{}
 
 \begin{document}
 
