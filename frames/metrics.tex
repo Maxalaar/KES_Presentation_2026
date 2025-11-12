@@ -1,0 +1,14 @@
+\begin{frame}{}
+    \begin{align*}
+        \text{\BehaviorReconstructionName} 
+            &= \frac{1}{n \sum_{i=1}^{m} g_{\OriginalPolicy}^{i}} 
+               \sum_{j=1}^{n} \sum_{k=1}^{m} g_{\SurrogatePolicy{j}}^{k} \\[1em]
+        \text{\ClusteringUniversalityName} 
+            &= \frac{1}{\binom{n}{2}} 
+               \sum_{i=1}^{n} \sum_{j=0}^{i-1} 
+               \operatorname{\AdjustedRandIndexAcronym}(\mathcal{C}_{i}, \mathcal{C}_{j}) \\[1em]
+        \text{\AbstractionScoreName} 
+            &= 1 - \frac{1}{n} 
+               \sum_{i=1}^{n} \max \big( A^{obs}_{i}, A^{act}_{i}, 0 \big)
+    \end{align*}
+\end{frame}

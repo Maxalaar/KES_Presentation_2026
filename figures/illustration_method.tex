@@ -1,6 +1,6 @@
-\begin{figure*}[t]
+\begin{figure}[t]
     \centering
-    \resizebox{0.85\textwidth}{!}{
+    \resizebox{0.8\textwidth}{!}{
     \begin{tikzpicture}
         \node (observation) [minimum height=1.5cm, minimum width=2.5cm, align=center] at (0, 0) {\hl{Observation} \\ \large $O$};
         
@@ -119,8 +119,6 @@
         \addplot[opacity=0.2] fill between[of=A and B, soft clip={domain=0:15}];
         \end{axis}
         
-        \node[align=center] at ($(distribution_match.north) + (0, 1.25cm)$) {$\textcolor{myred}{\pi}^{\textcolor{myred}{'}}_{\textcolor{myred}{\Theta}}$ is trained to be as close as \\ possible of $\textcolor{mygreen}{\pi}$ for all $O$ in  order \\ to reproduce its behavior.};
-        
         \draw[->] ($(policy_distribution.east) + (0.2cm, 0)$) -- ($(policy_distribution.east) + (0.5cm, 0)$) |- ($(distribution_match.west) + (-0.2cm, 0)$);
         \draw[->] ($(surrogate_policy_distribution.east) + (0.2cm, 0)$) -- ($(surrogate_policy_distribution.east) + (0.5cm, 0)$) |- ($(distribution_match.west) + (-0.2cm, 0)$);
         
@@ -161,14 +159,7 @@
         \end{scope}
         \draw[->, dashed, preaction={draw=white,line width=6pt}] (surrogate_policy) |- ($(box_2.west) + (-0.2cm, 0)$);
 
-        \node[draw, rectangle, text centered, align=center, dashed, fill=white, inner sep=1.5mm] at ($(surrogate_policy) - (0, 2.0cm)$) {Projection obtained through \\ the function $\textcolor{myblue}{f_{enc}}$, which is \\ a subcomponent of $\textcolor{myred}{\pi}^{\textcolor{myred}{'}}_{\textcolor{myred}{\Theta}}$.};
-
-        \node[align=center] at ($(box_2.east) + (2.75cm, 0)$) {Once $\textcolor{myred}{\pi}^{\textcolor{myred}{'}}_{\textcolor{myred}{\Theta}}$ is trained,\\ observations are projected into $\textcolor{myblue}{\mathcal{Z}}$,\\ clustered automatically,\\ and interpreted for semantics.};
-
         \node[align=center] at ($(box_2.south) + (0, -0.3cm)$) {latent space $\textcolor{myblue}{\mathcal{Z}}$ of $\textcolor{myred}{\pi}^{\textcolor{myred}{'}}_{\textcolor{myred}{\Theta}}$};
     \end{tikzpicture}
     }
-    \caption{Illustration of the \methodName method.}
-    \Description{Illustration of the \methodName method.}
-    \label{fig:illustration_method}
-\end{figure*}
+\end{figure}
