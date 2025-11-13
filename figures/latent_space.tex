@@ -72,10 +72,10 @@
 
     \node[minimum height=1cm, minimum width=1cm, align=center] (distribution_label) at ($(distribution_1) + (0, 1.5cm)$) {Parameters \\ for the \\ \hl{Distribution}};
 
-    % Extract latent space
-    \node[align=center] (embedding_label) at ($(N3-6) + (0cm, -2cm)$) {\hl{Embedding} \\ $\textcolor{myblue}{E}$};
+    % Embedding
+    \node[align=center] (embedding_label) at ($(N3-6) + (0cm, -2cm)$) {\hl{Embedding}};
 
-    \draw[thick, ->] ($(N3-6) + (0cm, -0.5cm)$) -- ($(embedding_label) + (0cm, 0.5cm)$);
+    \draw[thick, dashed, ->] ($(N3-6) + (0cm, -0.5cm)$) -- ($(embedding_label) + (0cm, 0.5cm)$);
 
     \node[] (embedding) at ($(embedding_label) + (0, -2cm)$) {
         $\begin{bmatrix}
