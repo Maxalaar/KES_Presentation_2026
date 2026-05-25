@@ -1,6 +1,6 @@
 \begin{figure}[H]
     \centering
-    \resizebox{0.95\textwidth}{!}{
+    \resizebox{0.90\textwidth}{!}{
     \begin{tikzpicture}[x=3cm,y=1cm]
     \large
     \message{^^JDeep convolution neural network}
@@ -31,6 +31,9 @@
             \fi      
         }
     }
+
+    \node[draw, rectangle, fit=(N1-1)(N3-6)(N3-1)(N5-1), inner sep=0.25cm, dashed, rounded corners=0.3cm, color=mygreen] (policy) {};
+      \node[] (policy_label) at ($(policy.north) + (0, 0.5cm)$) {\scalebox{2.5}{$\textcolor{mygreen}{\pi}$}};
 
     % Observation
     \node[minimum height=1cm, minimum width=1cm] (observation_1) at ($(N1-1) + (-1.75cm, 0)$) {\scalebox{1.25}{$o_1$}};

@@ -1,0 +1,61 @@
+
+\begin{frame}{}
+
+\[
+\scalebox{0.85}{$\displaystyle
+    \operatorname{ARI}(\mathcal{C}_i, \mathcal{C}_j)
+    =
+    \frac{
+        \displaystyle\sum_{k,l}\binom{n_{kl}}{2}
+        -
+        \dfrac{
+            \displaystyle\sum_{k}\binom{a_k}{2}
+            \cdot
+            \displaystyle\sum_{l}\binom{b_l}{2}
+        }{\dbinom{n}{2}}
+    }{
+        \dfrac{1}{2}\!\left[
+            \displaystyle\sum_{k}\binom{a_k}{2}
+            +
+            \displaystyle\sum_{l}\binom{b_l}{2}
+        \right]
+        -
+        \dfrac{
+            \displaystyle\sum_{k}\binom{a_k}{2}
+            \cdot
+            \displaystyle\sum_{l}\binom{b_l}{2}
+        }{\dbinom{n}{2}}
+    }
+$}
+\]
+
+\begin{center}
+\scalebox{0.95}{%
+  \begin{minipage}{0.95\textwidth}
+    {\footnotesize
+    \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+        \begin{itemize}
+            \setlength\itemsep{0.4em}
+            \item[$\mathcal{C}_i,\mathcal{C}_j$] \ Two clusterings of $n$ elements
+            \item[$n_{kl}$] \ \# elements in cluster $k$ of $\mathcal{C}_i$ \textbf{and} $l$ of $\mathcal{C}_j$
+            \item[$a_k = \textstyle\sum_l n_{kl}$] \ Size of cluster $k$ in $\mathcal{C}_i$
+            \item[$b_l = \textstyle\sum_k n_{kl}$] \ Size of cluster $l$ in $\mathcal{C}_j$
+        \end{itemize}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+        \begin{itemize}
+            \setlength\itemsep{0.4em}
+            \item[$\tbinom{m}{2}$] \ \# pairs among $m$ elements
+            \item[\textbf{Num.}] \ Observed $-$ expected agreements
+            \item[\textbf{Den.}] \ Max possible $-$ expected agreements
+            \item[\textbf{Range}] \ $[-1,1]$: \quad $1$ perfect,\; $0$ random
+        \end{itemize}
+    \end{column}
+    \end{columns}
+    }
+  \end{minipage}
+}
+\end{center}
+
+\end{frame}
