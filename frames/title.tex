@@ -1,0 +1,31 @@
+% Title slide, laid out like the first slide of ICC_Presentation.pptx:
+% paper title on top, author names, then the affiliation, with the lab
+% logos along the bottom edge.
+\begin{frame}[plain]
+    \centering
+    \vfill
+
+    {\usebeamercolor[fg]{title}\bfseries\LARGE
+        Clustering Agent Representation\\[0.2em]
+        for Explaining Reinforcement Learning Policies\par}
+
+    \vspace{1.1cm}
+
+    {\large
+        \textbf{\textit{Maxime Alaarabiou}}, Laurent Vercouter, Nicolas Delestre\par}
+
+    \vspace{0.9cm}
+
+    {\footnotesize
+        INSA Rouen Normandie, Univ Rouen Normandie, Université Le Havre Normandie,\\
+        Normandie Univ, LITIS UR 4108, F-76000 Rouen, France\par}
+
+    \vfill
+
+    \begin{tikzpicture}[remember picture,overlay]
+        \node[anchor=south west, xshift=1cm, yshift=0.6cm] at (current page.south west)
+            {\includegraphics[height=1cm]{litis.png}};
+        \node[anchor=south east, xshift=-1cm, yshift=0.45cm] at (current page.south east)
+            {\includegraphics[height=1.2cm]{insa.jpg}};
+    \end{tikzpicture}
+\end{frame}
